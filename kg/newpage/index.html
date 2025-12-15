@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Start Kindergarten School</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Custom styles for professional kindergarten look */
+        :root {
+            --primary-color: #6366f1; /* Indigo 500 */
+            --secondary-color: #f59e0b; /* Amber 500 */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Responsive navigation toggle styling */
+        .mobile-menu {
+            transition: max-height 0.3s ease-in-out;
+            max-height: 0;
+            overflow: hidden;
+        }
+        .mobile-menu.active {
+            max-height: 500px; /* Arbitrary large value to show all content */
+        }
+        
+        /* Custom gradient background */
+        .bg-kindergarten {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); /* Soft blue/white gradient */
+        }
+        
+        /* Custom Button Style */
+        .btn-primary {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 9999px;
+            font-weight: 700;
+            box-shadow: 0 10px 15px -3px rgba(245, 158, 11, 0.5), 0 4px 6px -2px rgba(245, 158, 11, 0.05);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 20px 25px -5px rgba(245, 158, 11, 0.5), 0 8px 10px -6px rgba(245, 158, 11, 0.1);
+        }
+    </style>
+</head>
+
+<body class="bg-kindergarten min-h-screen text-gray-800">
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            
+            <a href="#home" class="flex items-center space-x-2 text-indigo-600 font-extrabold text-2xl tracking-tight text-indigo-800 hover:shadow-xl">
+                
+                <img src="img/logo.png" class="w-[3rem]"/>
+                <span>Bright Start School</span>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden md:flex space-x-6">
+                <a href="index.html" class="text-gray-600 hover:text-indigo-600 font-semibold transition duration-150">Home</a>
+                <a href="about.html" class="text-gray-600 hover:text-indigo-600 font-semibold transition duration-150">About Us</a>
+                <a href="curriculum.html" class="text-gray-600 hover:text-indigo-600 font-semibold transition duration-150">Curriculum</a>
+                <a href="contact.html" class="text-gray-600 hover:text-indigo-600 font-semibold transition duration-150">Contact Us</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle-btn" class="md:hidden p-2 rounded-lg text-gray-600 hover:bg-gray-100 transition">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="mobile-menu md:hidden bg-white shadow-inner pb-2">
+            <a href="index.html" class="block py-2 px-4 text-gray-700 hover:bg-indigo-50 font-medium transition" onclick="toggleMenu()">Home</a>
+            <a href="about.html" class="block py-2 px-4 text-gray-700 hover:bg-indigo-50 font-medium transition" onclick="toggleMenu()">About Us</a>
+            <a href="curriculum.html" class="block py-2 px-4 text-gray-700 hover:bg-indigo-50 font-medium transition" onclick="toggleMenu()">Curriculum</a>
+            <a href="contact.html" class="block py-2 px-4 text-gray-700 hover:bg-indigo-50 font-medium transition" onclick="toggleMenu()">Contact Us</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-20 pb-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-5xl md:text-6xl font-extrabold text-indigo-700 leading-tight mb-4">
+                    Sparking Joyful Learning from Day One!
+                </h1>
+                <p class="text-xl text-gray-600 mb-10">
+                    Welcome to Our Happy Kindergarten, where curiosity leads to discovery and every day is an adventure in growth and creativity.
+                </p>
+                <a href="#contact" class="btn-primary inline-block">
+                    Enroll Now
+                </a>
+            </div>
+            <!-- Mock Illustration/Image Placeholder -->
+            <div class="mt-16 flex justify-center">
+                <img src="img/bg.jpg"  
+                     class="rounded-3xl shadow-2xl shadow-indigo-300/50 transform hover:scale-[1.01] transition duration-500 ease-in-out border-4 border-white" 
+                     alt="Kindergarten classroom placeholder illustration">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white shadow-inner-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <!-- Content Side -->
+            <div>
+                <span class="text-sm font-semibold uppercase text-amber-500 tracking-wider">Our Philosophy</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 leading-snug mt-2">
+                    <span class="text-indigo-600">~ Spark Wonder.</span> Grow Together.
+                </h2>
+                <p class="mt-6 text-lg text-gray-600">
+                    Welcome to our kindergarten family! This is where young minds blossom through joyful discovery and playful learning. We provide a nurturing, creative environment where every child feels safe to explore, make friends, and build a strong foundation for their educational journey. 
+                </p>
+                <p class="mt-4 text-lg text-gray-600 font-medium">
+                    Our dedicated educators focus on holistic development, blending academic readiness with essential social-emotional skills.
+                </p>
+                <a href="#features" class="mt-8 inline-block bg-indigo-600 text-white font-semibold py-3 px-6 rounded-full shadow-lg hover:bg-indigo-700 transition duration-300">
+                    Meet Our Team
+                </a>
+            </div>
+            <!-- Image/Visual Side -->
+            <div class="flex justify-center">
+                <div class="relative p-2 bg-indigo-50 rounded-[2rem] shadow-2xl border-4 border-indigo-200">
+                    <!-- Placeholder Image for a child/teacher interaction -->
+                    <img src="img/img2.jpg" 
+                         class="rounded-3xl object-cover w-full h-[450px]"
+                         alt="Teacher reading to children in a bright classroom.">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features/Curriculum Section -->
+    <section id="features" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-sm font-semibold uppercase text-indigo-600 tracking-wider">What We Offer</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mt-2">Our Core Curriculum Pillars</h2>
+                <p class="mt-4 text-xl text-gray-600 max-w-2xl mx-auto">A balanced approach to development in a safe, inspiring setting.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Feature 1: Creative Arts -->
+                <div class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]">
+                    <img src="img/kg7.jpg" 
+                         class="rounded-3xl object-cover w-full h-[450px]"/>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4 pt-[2rem]">Creative Arts & Expression</h3>
+                    <p class="text-gray-600">We nurture imagination through painting, music, drama, and storytelling, allowing children to express themselves freely and build confidence.</p>
+                </div>
+
+                <!-- Feature 2: Early Literacy -->
+                <div class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]">
+                    <div class="text-indigo-600 mb-4">
+                        <img src="img/kg6.jpg" class="rounded-3xl object-cover w-full h-[450px]"/>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4 pt-[2rem]">Foundational Literacy & Numeracy</h3>
+                    <p class="text-gray-600">Engaging activities and games introduce letters, sounds, numbers, and basic math concepts, preparing them for primary school.</p>
+                </div>
+
+                <!-- Feature 3: Social-Emotional -->
+                <div class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]">
+                    <div class="text-green-500 mb-4">
+                         <img src="img/kg4.jpg" class="rounded-3xl object-cover w-full h-[450px]"/>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4 pt-[2rem]">Social & Emotional Development</h3>
+                    <p class="text-gray-600">Through collaborative play, we teach empathy, sharing, conflict resolution, and self-regulation in a supportive group environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Contact Section -->
+    <section id="contact" class="py-20 bg-indigo-600">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-4">Ready to Start Their Bright Future?</h2>
+            <p class="text-xl text-indigo-100 mb-10">
+                Spaces are limited! Schedule a tour today to see our joyful classrooms in action and meet our loving staff.
+            </p>
+            <a href="mailto:enroll@brightstart.com" class="btn-primary inline-block bg-white text-indigo-600 hover:bg-gray-100 shadow-xl">
+                Contact Admissions
+            </a>
+            <p class="mt-6 text-sm text-indigo-200">
+                Call us at: +91 9876543210 | Visit us at: Ballia- 277001, U.P
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-400">
+            <p>&copy; 2025 Bright Start Kindergarten School. All rights reserved.</p>
+            <p class="mt-2">Privacy Policy | Terms of Use</p>
+        </div>
+    </footer>
+
+</body>
+</html>
